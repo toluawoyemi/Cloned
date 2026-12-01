@@ -8,9 +8,11 @@
 
 ## Part 4: Testing
 | Country | Result / issues |
-
-|  Ghana | Worked. Showed name, capital, region, subregion, population and currency. |
+| --- | --- |
+| Ghana | Worked. Showed name, capital, region, subregion, population and currency. |
 | Jamaica | Worked. All details displayed correctly. |
-| Brazil | Worked. All details displayed correctly.|
+| Brazil | Worked. All details displayed correctly. |
 
-Additional detail implemented: Currency, using `data.currencies[0].name`
+Additional detail implemented: Currency, using `data.currencies[0].name`.
+
+
