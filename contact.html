@@ -1,59 +1,47 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <title>Contact Me</title>
-    <script src="script.js" defer></script>
-<p id="message">Thanks for reaching out!</p>
-
-
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | ShotBy9ine</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
 
-   
     <nav>
         <a href="index.html">Home</a>
-        <a href="page2.html">Page 2</a>
+        <a href="page2.html">My Why</a>
         <a href="contact.html">Contact Me</a>
     </nav>
 
-  
     <main>
-
         <h1>Contact Me</h1>
 
-        <form>
-
+        <form id="contactForm">
             <label for="name">Name:</label>
             <input type="text" id="name" name="name">
-
-            <br><br>
 
             <label for="email">Email:</label>
             <input type="email" id="email" name="email">
 
-            <br><br>
-
-            <input type="radio" id="radio1" name="contact">
+            <p>Can I contact you about booking?</p>
+            <input type="radio" id="radio1" name="contact" value="yes">
             <label for="radio1">Yes, contact me</label>
 
-            <br><br>
-
-            <input type="radio" id="radio2" name="contact">
+            <input type="radio" id="radio2" name="contact" value="no">
             <label for="radio2">No, don't contact me</label>
 
-            <br><br>
-
-            <input type="submit" value="Submit">
-            
-
+            <br>
+            <input type="submit" value="Submit" class="button">
         </form>
 
+        <p id="message"></p>
     </main>
 
-</body>
+    <footer class="footer">
+        <p>&copy; 2026 ShotBy9ine Productions</p>
+    </footer>
 
+</body>
 </html>
